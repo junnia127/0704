@@ -1,0 +1,19 @@
+# Python 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 向量数据库（RAG 作业生成的文件很大）
+chroma_db/
+
+# IDE 配置
+.idea/
+.vscode/
+
+# 敏感信息（包含 API Key 的文件）
+*.env
